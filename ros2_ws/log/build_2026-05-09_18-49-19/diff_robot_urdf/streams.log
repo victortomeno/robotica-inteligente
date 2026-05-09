@@ -1,0 +1,21 @@
+[1.418s] Invoking command in '/home/victor/ros2_ws/src/diff_robot_urdf': PYTHONPATH=/home/victor/ros2_ws/build/diff_robot_urdf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diff_robot_urdf build --build-base /home/victor/ros2_ws/build/diff_robot_urdf/build install --record /home/victor/ros2_ws/build/diff_robot_urdf/install.log --single-version-externally-managed install_data
+[1.776s] running egg_info
+[1.805s] writing ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/PKG-INFO
+[1.806s] writing dependency_links to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/dependency_links.txt
+[1.806s] writing requirements to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/requires.txt
+[1.807s] writing top-level names to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/top_level.txt
+[1.868s] reading manifest file '../../build/diff_robot_urdf/diff_robot_urdf.egg-info/SOURCES.txt'
+[1.870s] writing manifest file '../../build/diff_robot_urdf/diff_robot_urdf.egg-info/SOURCES.txt'
+[1.870s] running build
+[1.870s] running build_py
+[1.871s] running install
+[1.879s] running install_lib
+[1.909s] running install_data
+[1.910s] copying launch/sim.launch.py -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/launch
+[1.911s] copying worlds/tracer_classroom.sdf -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/worlds
+[1.913s] running install_egg_info
+[1.944s] removing '/home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf-0.0.0-py3.12.egg-info' (and everything under it)
+[1.945s] Copying ../../build/diff_robot_urdf/diff_robot_urdf.egg-info to /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf-0.0.0-py3.12.egg-info
+[1.946s] running install_scripts
+[2.199s] writing list of installed files to '/home/victor/ros2_ws/build/diff_robot_urdf/install.log'
+[2.232s] Invoked command in '/home/victor/ros2_ws/src/diff_robot_urdf' returned '0': PYTHONPATH=/home/victor/ros2_ws/build/diff_robot_urdf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diff_robot_urdf build --build-base /home/victor/ros2_ws/build/diff_robot_urdf/build install --record /home/victor/ros2_ws/build/diff_robot_urdf/install.log --single-version-externally-managed install_data

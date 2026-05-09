@@ -1,0 +1,86 @@
+[0.000000] (-) TimerEvent: {}
+[0.000159] (diff_robot_urdf) JobQueued: {'identifier': 'diff_robot_urdf', 'dependencies': OrderedDict()}
+[0.000212] (diff_robot_urdf) JobStarted: {'identifier': 'diff_robot_urdf'}
+[0.099269] (-) TimerEvent: {}
+[0.199624] (-) TimerEvent: {}
+[0.299971] (-) TimerEvent: {}
+[0.400255] (-) TimerEvent: {}
+[0.500533] (-) TimerEvent: {}
+[0.600850] (-) TimerEvent: {}
+[0.701105] (-) TimerEvent: {}
+[0.801475] (-) TimerEvent: {}
+[0.901812] (-) TimerEvent: {}
+[1.002135] (-) TimerEvent: {}
+[1.102505] (-) TimerEvent: {}
+[1.202887] (-) TimerEvent: {}
+[1.204585] (diff_robot_urdf) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/diff_robot_urdf', 'build', '--build-base', '/home/victor/ros2_ws/build/diff_robot_urdf/build', 'install', '--record', '/home/victor/ros2_ws/build/diff_robot_urdf/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/victor/ros2_ws/src/diff_robot_urdf', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'victor', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LIBGL_ALWAYS_SOFTWARE': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/victor', 'OLDPWD': '/home/victor', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'victor', 'NAME': 'DESKTOP-NPI8CIG', 'WSL_INTEROP': '/run/WSL/1538_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Rockwell Software/RSCommon:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/dotnet/:/mnt/c/Program Files (x86)/CODESYS/APInstaller/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/mico-corp/mico/bin:/mnt/c/Program Files/AutoFirma/AutoFirma:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/MATLAB/R2025b/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/Victor/.local/bin:/mnt/c/Users/Victor/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/Victor/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/Victor/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Victor/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/Victor/AppData/Local/Programs/Antigravity/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/victor/ros2_ws/build/diff_robot_urdf', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/victor/ros2_ws/build/diff_robot_urdf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}, 'shell': False}
+[1.303059] (-) TimerEvent: {}
+[1.403362] (-) TimerEvent: {}
+[1.468641] (diff_robot_urdf) StdoutLine: {'line': b'running egg_info\n'}
+[1.469002] (diff_robot_urdf) StdoutLine: {'line': b'creating ../../build/diff_robot_urdf/diff_robot_urdf.egg-info\n'}
+[1.489442] (diff_robot_urdf) StdoutLine: {'line': b'writing ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/PKG-INFO\n'}
+[1.489778] (diff_robot_urdf) StdoutLine: {'line': b'writing dependency_links to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/dependency_links.txt\n'}
+[1.490069] (diff_robot_urdf) StdoutLine: {'line': b'writing requirements to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/requires.txt\n'}
+[1.490417] (diff_robot_urdf) StdoutLine: {'line': b'writing top-level names to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/top_level.txt\n'}
+[1.490529] (diff_robot_urdf) StdoutLine: {'line': b"writing manifest file '../../build/diff_robot_urdf/diff_robot_urdf.egg-info/SOURCES.txt'\n"}
+[1.503398] (-) TimerEvent: {}
+[1.531291] (diff_robot_urdf) StdoutLine: {'line': b"reading manifest file '../../build/diff_robot_urdf/diff_robot_urdf.egg-info/SOURCES.txt'\n"}
+[1.532143] (diff_robot_urdf) StdoutLine: {'line': b"writing manifest file '../../build/diff_robot_urdf/diff_robot_urdf.egg-info/SOURCES.txt'\n"}
+[1.532605] (diff_robot_urdf) StdoutLine: {'line': b'running build\n'}
+[1.532830] (diff_robot_urdf) StdoutLine: {'line': b'running build_py\n'}
+[1.533370] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/build/diff_robot_urdf/build\n'}
+[1.533503] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/build/diff_robot_urdf/build/lib\n'}
+[1.533824] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/build/diff_robot_urdf/build/lib/diff_robot_urdf\n'}
+[1.534158] (diff_robot_urdf) StdoutLine: {'line': b'copying diff_robot_urdf/__init__.py -> /home/victor/ros2_ws/build/diff_robot_urdf/build/lib/diff_robot_urdf\n'}
+[1.534436] (diff_robot_urdf) StdoutLine: {'line': b'running install\n'}
+[1.539989] (diff_robot_urdf) StdoutLine: {'line': b'running install_lib\n'}
+[1.561907] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf\n'}
+[1.562291] (diff_robot_urdf) StdoutLine: {'line': b'copying /home/victor/ros2_ws/build/diff_robot_urdf/build/lib/diff_robot_urdf/__init__.py -> /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf\n'}
+[1.562824] (diff_robot_urdf) StdoutLine: {'line': b'byte-compiling /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf/__init__.py to __init__.cpython-312.pyc\n'}
+[1.563293] (diff_robot_urdf) StdoutLine: {'line': b'running install_data\n'}
+[1.563397] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/share/ament_index\n'}
+[1.563662] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/share/ament_index/resource_index\n'}
+[1.563924] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/share/ament_index/resource_index/packages\n'}
+[1.564235] (diff_robot_urdf) StdoutLine: {'line': b'copying resource/diff_robot_urdf -> /home/victor/ros2_ws/install/diff_robot_urdf/share/ament_index/resource_index/packages\n'}
+[1.564595] (diff_robot_urdf) StdoutLine: {'line': b'copying package.xml -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf\n'}
+[1.564741] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/launch\n'}
+[1.564970] (diff_robot_urdf) StdoutLine: {'line': b'copying launch/sim.launch.py -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/launch\n'}
+[1.565082] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/worlds\n'}
+[1.565311] (diff_robot_urdf) StdoutLine: {'line': b'copying worlds/Loyola_Hospital_min.world -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/worlds\n'}
+[1.565675] (diff_robot_urdf) StdoutLine: {'line': b'copying worlds/tracer_classroom.sdf -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/worlds\n'}
+[1.565920] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.566138] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/rl_wheel.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.566402] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/fl_wheel.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.566522] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/tracer.gazebo -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.566848] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/tracer_wheel_1.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.567105] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/rr_castor.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.567248] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/tracer_v1.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.567503] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/tracer_wheel.gazebo -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.567617] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/fr_wheel.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.568461] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/rl_castor.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.568773] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/rr_wheel.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.568943] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/empty.urdf -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.569258] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/tracer_wheel_2.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.569529] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/fr_castor.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.569785] (diff_robot_urdf) StdoutLine: {'line': b'copying urdf/fl_castor.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf\n'}
+[1.570157] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes\n'}
+[1.570375] (diff_robot_urdf) StdoutLine: {'line': b'copying meshes/castor.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes\n'}
+[1.570457] (diff_robot_urdf) StdoutLine: {'line': b'copying meshes/tracer_base_link.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes\n'}
+[1.589725] (diff_robot_urdf) StdoutLine: {'line': b'copying meshes/castor_joint.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes\n'}
+[1.590536] (diff_robot_urdf) StdoutLine: {'line': b'copying meshes/caster.stl -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes\n'}
+[1.590847] (diff_robot_urdf) StdoutLine: {'line': b'copying meshes/tracer_wheel.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes\n'}
+[1.592280] (diff_robot_urdf) StdoutLine: {'line': b'copying meshes/tracer_base_link_no_wheel.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes\n'}
+[1.603490] (-) TimerEvent: {}
+[1.608331] (diff_robot_urdf) StdoutLine: {'line': b'copying meshes/caster_L.stl -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes\n'}
+[1.608806] (diff_robot_urdf) StdoutLine: {'line': b'creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/config\n'}
+[1.609107] (diff_robot_urdf) StdoutLine: {'line': b'copying config/ros_gz_bridge.yaml -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/config\n'}
+[1.609952] (diff_robot_urdf) StdoutLine: {'line': b'copying config/tracer_v1_control.yaml -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/config\n'}
+[1.610210] (diff_robot_urdf) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.632829] (diff_robot_urdf) StdoutLine: {'line': b'Copying ../../build/diff_robot_urdf/diff_robot_urdf.egg-info to /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf-0.0.0-py3.12.egg-info\n'}
+[1.633998] (diff_robot_urdf) StdoutLine: {'line': b'running install_scripts\n'}
+[1.703636] (-) TimerEvent: {}
+[1.770645] (diff_robot_urdf) StdoutLine: {'line': b"writing list of installed files to '/home/victor/ros2_ws/build/diff_robot_urdf/install.log'\n"}
+[1.795308] (diff_robot_urdf) CommandEnded: {'returncode': 0}
+[1.803777] (-) TimerEvent: {}
+[1.812384] (diff_robot_urdf) JobEnded: {'identifier': 'diff_robot_urdf', 'rc': 0}
+[1.813781] (-) EventReactorShutdown: {}

@@ -1,0 +1,63 @@
+[1.206s] Invoking command in '/home/victor/ros2_ws/src/diff_robot_urdf': PYTHONPATH=/home/victor/ros2_ws/build/diff_robot_urdf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diff_robot_urdf build --build-base /home/victor/ros2_ws/build/diff_robot_urdf/build install --record /home/victor/ros2_ws/build/diff_robot_urdf/install.log --single-version-externally-managed install_data
+[1.469s] running egg_info
+[1.469s] creating ../../build/diff_robot_urdf/diff_robot_urdf.egg-info
+[1.489s] writing ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/PKG-INFO
+[1.490s] writing dependency_links to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/dependency_links.txt
+[1.490s] writing requirements to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/requires.txt
+[1.490s] writing top-level names to ../../build/diff_robot_urdf/diff_robot_urdf.egg-info/top_level.txt
+[1.490s] writing manifest file '../../build/diff_robot_urdf/diff_robot_urdf.egg-info/SOURCES.txt'
+[1.531s] reading manifest file '../../build/diff_robot_urdf/diff_robot_urdf.egg-info/SOURCES.txt'
+[1.532s] writing manifest file '../../build/diff_robot_urdf/diff_robot_urdf.egg-info/SOURCES.txt'
+[1.533s] running build
+[1.533s] running build_py
+[1.533s] creating /home/victor/ros2_ws/build/diff_robot_urdf/build
+[1.533s] creating /home/victor/ros2_ws/build/diff_robot_urdf/build/lib
+[1.534s] creating /home/victor/ros2_ws/build/diff_robot_urdf/build/lib/diff_robot_urdf
+[1.534s] copying diff_robot_urdf/__init__.py -> /home/victor/ros2_ws/build/diff_robot_urdf/build/lib/diff_robot_urdf
+[1.534s] running install
+[1.540s] running install_lib
+[1.562s] creating /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf
+[1.562s] copying /home/victor/ros2_ws/build/diff_robot_urdf/build/lib/diff_robot_urdf/__init__.py -> /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf
+[1.563s] byte-compiling /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf/__init__.py to __init__.cpython-312.pyc
+[1.563s] running install_data
+[1.563s] creating /home/victor/ros2_ws/install/diff_robot_urdf/share/ament_index
+[1.564s] creating /home/victor/ros2_ws/install/diff_robot_urdf/share/ament_index/resource_index
+[1.564s] creating /home/victor/ros2_ws/install/diff_robot_urdf/share/ament_index/resource_index/packages
+[1.564s] copying resource/diff_robot_urdf -> /home/victor/ros2_ws/install/diff_robot_urdf/share/ament_index/resource_index/packages
+[1.564s] copying package.xml -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf
+[1.565s] creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/launch
+[1.565s] copying launch/sim.launch.py -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/launch
+[1.565s] creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/worlds
+[1.565s] copying worlds/Loyola_Hospital_min.world -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/worlds
+[1.566s] copying worlds/tracer_classroom.sdf -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/worlds
+[1.566s] creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.566s] copying urdf/rl_wheel.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.566s] copying urdf/fl_wheel.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.566s] copying urdf/tracer.gazebo -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.567s] copying urdf/tracer_wheel_1.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.567s] copying urdf/rr_castor.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.567s] copying urdf/tracer_v1.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.567s] copying urdf/tracer_wheel.gazebo -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.567s] copying urdf/fr_wheel.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.568s] copying urdf/rl_castor.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.569s] copying urdf/rr_wheel.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.569s] copying urdf/empty.urdf -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.569s] copying urdf/tracer_wheel_2.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.570s] copying urdf/fr_castor.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.570s] copying urdf/fl_castor.xacro -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/urdf
+[1.570s] creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes
+[1.570s] copying meshes/castor.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes
+[1.570s] copying meshes/tracer_base_link.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes
+[1.590s] copying meshes/castor_joint.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes
+[1.590s] copying meshes/caster.stl -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes
+[1.591s] copying meshes/tracer_wheel.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes
+[1.592s] copying meshes/tracer_base_link_no_wheel.dae -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes
+[1.608s] copying meshes/caster_L.stl -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/meshes
+[1.609s] creating /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/config
+[1.609s] copying config/ros_gz_bridge.yaml -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/config
+[1.610s] copying config/tracer_v1_control.yaml -> /home/victor/ros2_ws/install/diff_robot_urdf/share/diff_robot_urdf/config
+[1.610s] running install_egg_info
+[1.633s] Copying ../../build/diff_robot_urdf/diff_robot_urdf.egg-info to /home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages/diff_robot_urdf-0.0.0-py3.12.egg-info
+[1.634s] running install_scripts
+[1.771s] writing list of installed files to '/home/victor/ros2_ws/build/diff_robot_urdf/install.log'
+[1.795s] Invoked command in '/home/victor/ros2_ws/src/diff_robot_urdf' returned '0': PYTHONPATH=/home/victor/ros2_ws/build/diff_robot_urdf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/victor/ros2_ws/install/diff_robot_urdf/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/diff_robot_urdf build --build-base /home/victor/ros2_ws/build/diff_robot_urdf/build install --record /home/victor/ros2_ws/build/diff_robot_urdf/install.log --single-version-externally-managed install_data
